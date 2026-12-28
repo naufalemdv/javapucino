@@ -58,11 +58,12 @@ button{cursor:pointer;border:0;background:none}
 
 /* ============ RAIL ============ */
 .rail{flex:0 0 var(--rail);width:var(--rail);background:#fff;color:var(--ink);border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:60}
-.rail-top{padding:20px 18px 14px;display:flex;align-items:center;gap:11px;border-bottom:1px solid var(--line-soft)}
+.rail-top{padding:18px 18px 14px;display:flex;align-items:center;border-bottom:1px solid var(--line-soft)}
 .rail-top .mark,.rail .mark{width:36px;height:36px;font-size:19px;background:var(--red);color:#fff}
-.rail-brand{min-width:0}
+.rail-brand{width:100%;min-width:0}
+.rail-logo{display:block;width:100%;max-width:176px;height:auto}
 .rail-brand .wm{font-size:17px;color:var(--red)}
-.rail-brand small{display:block;font-size:10.5px;color:var(--ink-3);font-weight:600;letter-spacing:.02em;margin-top:3px}
+.rail-brand small{display:block;font-size:11px;color:var(--ink-3);font-weight:600;letter-spacing:.02em;margin-top:5px}
 .rail-scroll{flex:1;overflow-y:auto;padding:4px 12px 14px}
 .rail-group{margin:16px 0 7px;padding:0 4px;font-size:10.5px;font-weight:700;color:var(--ink-4);letter-spacing:.06em;text-transform:uppercase}
 .nav{display:flex;align-items:center;gap:10px;width:100%;padding:7px 10px 7px 7px;margin-bottom:6px;border:1px solid var(--line);border-radius:12px;background:var(--snow);color:var(--ink-2);font-weight:700;font-size:13.5px;text-align:left;transition:background .12s,color .12s,border-color .12s,box-shadow .12s}
@@ -408,8 +409,9 @@ td.c,th.c{text-align:center}
 @media (max-width:1180px){ .grid2{grid-template-columns:1fr} }
 @media (max-width:1024px){
   :root{--rail:74px}
-  .rail-brand,.rail-group,.nav span,.nav .pill,.rail-foot .who{display:none}
-  .rail-top{justify-content:center;padding:18px 0 12px}
+  .rail-brand small,.rail-group,.nav span,.nav .pill,.rail-foot .who{display:none}
+  .rail-top{justify-content:center;padding:18px 8px 12px}
+  .rail-logo{max-width:56px;margin:0 auto}
   .nav{justify-content:center;padding:6px 0}
   .rail-scroll{padding:4px 10px 14px}
   .rail-foot{margin:0 8px 12px;padding:8px 0}
@@ -428,8 +430,9 @@ td.c,th.c{text-align:center}
   .rail{position:fixed;inset:0 auto 0 0;width:250px;flex-basis:250px;transform:translateX(-100%);transition:transform .22s cubic-bezier(.2,.9,.3,1)}
   body.nav-open .rail{transform:none;box-shadow:var(--shadow-3)}
   body.nav-open::after{content:"";position:fixed;inset:0;background:rgba(176,20,26,.28);z-index:55}
-  .rail-brand,.rail-group,.nav span,.nav .pill,.rail-foot .who{display:block}
-  .rail-top{justify-content:flex-start;padding:20px 18px 14px}
+  .rail-brand small,.rail-group,.nav span,.nav .pill,.rail-foot .who{display:block}
+  .rail-top{justify-content:flex-start;padding:18px 18px 14px}
+  .rail-logo{max-width:176px;margin:0}
   .nav{justify-content:flex-start;padding:7px 10px 7px 7px}
   .rail-scroll{padding:4px 12px 14px}
   .rail-foot{margin:0 12px 12px;padding:9px 9px 9px 10px}

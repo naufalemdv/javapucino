@@ -31,9 +31,8 @@
 
 <aside class="rail">
     <div class="rail-top">
-        <div class="mark" style="width:36px;height:36px;font-size:19px">J</div>
         <div class="rail-brand">
-            <span class="wm">{{ $appSettings['store_name'] ?? 'Javapucino' }}</span>
+            <img class="rail-logo" src="{{ asset('images/logo-javapucino.png') }}" alt="{{ $appSettings['store_name'] ?? 'Javapucino' }}">
             <small>{{ $u->isAdmin() ? 'CMS Admin' : 'Portal Kasir' }}</small>
         </div>
     </div>
